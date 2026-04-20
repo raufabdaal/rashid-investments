@@ -1,0 +1,710 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rashid Investments Ltd — Forex Trading, Real Estate & Automotive | Kampala, Uganda</title>
+  <meta name="description" content="Rashid Investments Ltd is a Ugandan multi-sector portfolio company specializing in forex trading & mentorship, premium real estate, and exclusive automotive services. Founded by Sserunjogi Rashid in Kampala." />
+  <meta name="keywords" content="Rashid Investments, Forex Trading Uganda, Real Estate Kampala, Car Sales Uganda, Investment Portfolio" />
+  <meta property="og:title" content="Rashid Investments Ltd — Multi-Sector Portfolio, Kampala" />
+  <meta property="og:description" content="Forex trading, premium real estate, and exclusive automotive services. Uganda's trusted multi-sector portfolio." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts: Cormorant (display), DM Sans (body), DM Mono (labels) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@300;600&family=DM+Mono:wght@300;400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============================================
+       NAVIGATION — Sticky, glass-blur, gold accent
+       ============================================ -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <!-- Logo — SVG inline monogram -->
+      <a href="#hero" class="nav-logo" aria-label="Rashid Investments Home">
+        <svg class="logo-svg" viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+          <!-- Thin circle containing the RI monogram -->
+          <circle cx="30" cy="24" r="20" fill="none" stroke="#C6993F" stroke-width="0.8"/>
+          <!-- R letter — tall, elegant strokes -->
+          <text x="20" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">R</text>
+          <!-- I letter — paired with R -->
+          <text x="32" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">I</text>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-name">RASHID INVESTMENTS</span>
+          <span class="logo-location">KAMPALA · UGANDA</span>
+        </div>
+      </a>
+
+      <!-- Desktop nav links -->
+      <div class="nav-links" id="navLinks">
+        <a href="#trading" class="nav-link" data-section="trading">Trading</a>
+        <a href="#realestate" class="nav-link" data-section="realestate">Real Estate</a>
+        <a href="#automotive" class="nav-link" data-section="automotive">Automotive</a>
+        <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+      </div>
+
+      <!-- WhatsApp CTA pill -->
+      <a href="#" class="nav-whatsapp" id="navWhatsapp" target="_blank" rel="noopener">
+        <!-- WhatsApp SVG icon -->
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Chat with Rashid
+      </a>
+
+      <!-- Mobile hamburger -->
+      <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#trading" class="mobile-link">Trading</a>
+    <a href="#realestate" class="mobile-link">Real Estate</a>
+    <a href="#automotive" class="mobile-link">Automotive</a>
+    <a href="#contact" class="mobile-link">Contact</a>
+    <a href="#" class="mobile-whatsapp" id="mobileWhatsapp" target="_blank" rel="noopener">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+      WhatsApp Rashid
+    </a>
+  </div>
+
+  <!-- ============================================
+       SECTION 1 — HERO
+       ============================================ -->
+  <section class="hero" id="hero">
+    <!-- Animated constellation canvas — drawn by JS -->
+    <canvas id="heroCanvas" class="hero-canvas"></canvas>
+    <!-- Noise grain overlay -->
+    <div class="noise-overlay"></div>
+
+    <div class="hero-content">
+      <!-- Entrance animation: each element has a stagger class -->
+      <span class="hero-label anim-fade" style="--delay: 0s;">// KAMPALA, UGANDA — INVESTMENTS &amp; PORTFOLIO</span>
+
+      <h1 class="hero-headline">
+        <span class="hero-line anim-stamp" style="--delay: 0.4s;">One Name.</span>
+        <span class="hero-line hero-line--gold anim-stamp" style="--delay: 0.6s;">Three Verticals.</span>
+      </h1>
+
+      <div class="gold-divider anim-draw" style="--delay: 0.8s;"></div>
+
+      <p class="hero-sub anim-fade-up" style="--delay: 1.0s;">
+        Forex trading. Premium real estate. 
+        Exclusive automotive services. 
+        All representing the standard of 
+        Rashid Investments Ltd — Uganda's 
+        trusted multi-sector portfolio.
+      </p>
+
+      <div class="hero-buttons anim-fade" style="--delay: 1.3s;">
+        <a href="#trading" class="btn btn-primary">Explore Portfolio ↓</a>
+        <a href="#" class="btn btn-whatsapp" id="heroWhatsapp" target="_blank" rel="noopener">WhatsApp Rashid →</a>
+      </div>
+
+      <div class="hero-cards anim-cards" style="--delay: 1.6s;">
+        <a href="#trading" class="hero-card">
+          <span class="hero-card-num">01</span>
+          <span class="hero-card-title">Forex & Trading</span>
+          <span class="hero-card-sub">Market analysis · Mentorship</span>
+          <span class="hero-card-arrow">→</span>
+        </a>
+        <a href="#realestate" class="hero-card">
+          <span class="hero-card-num">02</span>
+          <span class="hero-card-title">Real Estate</span>
+          <span class="hero-card-sub">Land · Residential · Commercial</span>
+          <span class="hero-card-arrow">→</span>
+        </a>
+        <a href="#automotive" class="hero-card">
+          <span class="hero-card-num">03</span>
+          <span class="hero-card-title">Automotive</span>
+          <span class="hero-card-sub">Sales · Rental · Modifications</span>
+          <span class="hero-card-arrow">→</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="section-line"></div>
+  </section>
+
+  <!-- ============================================
+       SECTION 2 — FOREX TRADING
+       ============================================ -->
+  <section class="section section-trading" id="trading">
+    <div class="section-line"></div>
+    <div class="container">
+      <span class="section-label scroll-reveal">// 01 — TRADING</span>
+      <h2 class="section-headline scroll-reveal">
+        <span>The Market Doesn't</span>
+        <span class="gold">Wait.</span>
+      </h2>
+      <div class="gold-divider-sm scroll-reveal"></div>
+
+      <div class="trading-grid">
+        <!-- LEFT — TradingView Chart -->
+        <div class="trading-chart scroll-reveal">
+          <div class="tradingview-widget-container" style="height:420px; border-radius:12px; overflow:hidden; border:1px solid rgba(198,153,63,0.2);">
+            <div id="tradingview_widget" style="height:100%;"></div>
+          </div>
+        </div>
+
+        <!-- RIGHT — Trading info & services -->
+        <div class="trading-info scroll-reveal">
+          <p class="trading-intro">
+            Rashid Investments delivers precision forex trading and structured mentorship programs. 
+            We trade major pairs, gold (XAUUSD), and emerging market currencies — combining 
+            technical discipline with fundamental analysis shaped by years of market exposure.
+          </p>
+
+          <div class="trading-services">
+            <div class="trading-service">
+              <span class="trading-service-icon">◆</span>
+              <div>
+                <h3>Active Portfolio Trading</h3>
+                <p>Daily market analysis across XAUUSD, EUR/USD, GBP/USD, and USD/KES. Real positions, real returns, full transparency.</p>
+              </div>
+            </div>
+            <div class="trading-service">
+              <span class="trading-service-icon">◆</span>
+              <div>
+                <h3>1-on-1 Mentorship</h3>
+                <p>Structured programs for aspiring traders — from price action fundamentals to advanced risk management and position sizing.</p>
+              </div>
+            </div>
+            <div class="trading-service">
+              <span class="trading-service-icon">◆</span>
+              <div>
+                <h3>Signal & Analysis Channel</h3>
+                <p>Curated trade setups with entry, stop-loss, and take-profit — backed by the same analysis driving Rashid's own portfolio.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="trading-stats">
+            <div class="stat">
+              <span class="stat-value">XAUUSD</span>
+              <span class="stat-label">Primary Pair</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">3+ Yrs</span>
+              <span class="stat-label">Market Experience</span>
+            </div>
+            <div class="stat">
+              <span class="stat-value">Live</span>
+              <span class="stat-label">Portfolio Status</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn-primary">Start Mentorship →</a>
+        </div>
+      </div>
+    </div>
+    <div class="section-line"></div>
+  </section>
+
+  <!-- ============================================
+       SECTION 3 — REAL ESTATE
+       Light cream background for contrast
+       ============================================ -->
+  <section class="section section-realestate" id="realestate">
+    <div class="container">
+      <span class="section-label section-label--dark scroll-reveal">// 02 — REAL ESTATE</span>
+      <h2 class="section-headline section-headline--dark scroll-reveal">
+        <span>Ground That</span>
+        <span class="gold">Appreciates.</span>
+      </h2>
+      <div class="gold-divider-sm scroll-reveal"></div>
+
+      <p class="section-intro section-intro--dark scroll-reveal">
+        Strategic land acquisition and property investment across Uganda's fastest-growing corridors. 
+        From Kampala suburbs to emerging satellite towns — we identify value before the market catches up.
+      </p>
+
+      <!-- Property filter tabs -->
+      <div class="property-filters scroll-reveal">
+        <button class="filter-btn active" data-filter="all">All Properties</button>
+        <button class="filter-btn" data-filter="land">Land</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+      </div>
+
+      <!-- Property cards grid -->
+      <div class="property-grid" id="propertyGrid">
+        <!-- Card 1 -->
+        <div class="property-card scroll-reveal" data-type="land">
+          <div class="property-img" style="background: linear-gradient(135deg, #1a1a0a 0%, #2d2810 100%);">
+            <span class="property-badge">Available</span>
+            <div class="property-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1">
+                <path d="M3 21L12 3l9 18H3z"/>
+                <path d="M7 21l3-6 4 3 4-8"/>
+              </svg>
+            </div>
+          </div>
+          <div class="property-body">
+            <span class="property-type">LAND</span>
+            <h3 class="property-title">50x100ft Plot — Mukono</h3>
+            <p class="property-location">📍 Mukono, Central Uganda</p>
+            <div class="property-specs">
+              <span>50 × 100 ft</span>
+              <span>Titled</span>
+              <span>Ready to build</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">UGX 35M</span>
+              <a href="#contact" class="property-cta">Inquire →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="property-card scroll-reveal" data-type="land">
+          <div class="property-img" style="background: linear-gradient(135deg, #0a1a0d 0%, #102815 100%);">
+            <span class="property-badge">Hot Deal</span>
+            <div class="property-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1">
+                <path d="M3 21L12 3l9 18H3z"/>
+                <path d="M7 21l3-6 4 3 4-8"/>
+              </svg>
+            </div>
+          </div>
+          <div class="property-body">
+            <span class="property-type">LAND</span>
+            <h3 class="property-title">1 Acre — Entebbe Road</h3>
+            <p class="property-location">📍 Entebbe Road Corridor</p>
+            <div class="property-specs">
+              <span>1 Acre</span>
+              <span>Titled</span>
+              <span>Commercial zone</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">UGX 180M</span>
+              <a href="#contact" class="property-cta">Inquire →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="property-card scroll-reveal" data-type="residential">
+          <div class="property-img" style="background: linear-gradient(135deg, #1a140a 0%, #28200e 100%);">
+            <span class="property-badge">New Listing</span>
+            <div class="property-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1">
+                <rect x="3" y="10" width="18" height="11" rx="1"/>
+                <path d="M12 3l9 7H3l9-7z"/>
+                <rect x="9" y="15" width="6" height="6"/>
+              </svg>
+            </div>
+          </div>
+          <div class="property-body">
+            <span class="property-type">RESIDENTIAL</span>
+            <h3 class="property-title">3-Bed Bungalow — Kira</h3>
+            <p class="property-location">📍 Kira, Wakiso District</p>
+            <div class="property-specs">
+              <span>3 Bedrooms</span>
+              <span>2 Baths</span>
+              <span>Boys quarter</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">UGX 250M</span>
+              <a href="#contact" class="property-cta">Inquire →</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="property-card scroll-reveal" data-type="commercial">
+          <div class="property-img" style="background: linear-gradient(135deg, #0d0d1a 0%, #151528 100%);">
+            <span class="property-badge">Prime</span>
+            <div class="property-img-placeholder">
+              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1">
+                <rect x="4" y="6" width="16" height="15" rx="1"/>
+                <line x1="4" y1="10" x2="20" y2="10"/>
+                <line x1="9" y1="6" x2="9" y2="21"/>
+                <line x1="15" y1="6" x2="15" y2="21"/>
+                <line x1="4" y1="15" x2="20" y2="15"/>
+              </svg>
+            </div>
+          </div>
+          <div class="property-body">
+            <span class="property-type">COMMERCIAL</span>
+            <h3 class="property-title">Retail Space — Naalya</h3>
+            <p class="property-location">📍 Naalya, Kampala</p>
+            <div class="property-specs">
+              <span>1,200 sqft</span>
+              <span>Ground floor</span>
+              <span>High traffic</span>
+            </div>
+            <div class="property-footer">
+              <span class="property-price">UGX 8M/yr</span>
+              <a href="#contact" class="property-cta">Inquire →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 4 — AUTOMOTIVE
+       ============================================ -->
+  <section class="section section-automotive" id="automotive">
+    <div class="section-line"></div>
+    <div class="container">
+      <span class="section-label scroll-reveal">// 03 — AUTOMOTIVE</span>
+      <h2 class="section-headline scroll-reveal">
+        <span>Drive What You</span>
+        <span class="gold">Deserve.</span>
+      </h2>
+      <div class="gold-divider-sm scroll-reveal"></div>
+
+      <p class="section-intro scroll-reveal">
+        From sourcing exclusive vehicles to premium rentals and performance modifications — 
+        Rashid Investments delivers the automotive experience that matches your standards.
+      </p>
+
+      <!-- Automotive service tabs -->
+      <div class="auto-tabs scroll-reveal">
+        <button class="auto-tab active" data-auto="sales">Car Sales</button>
+        <button class="auto-tab" data-auto="rental">Rental</button>
+        <button class="auto-tab" data-auto="mods">Modifications</button>
+      </div>
+
+      <!-- Tab panels -->
+      <div class="auto-panels">
+        <!-- Sales panel -->
+        <div class="auto-panel active" id="panel-sales">
+          <div class="auto-panel-grid">
+            <div class="auto-feature-card scroll-reveal">
+              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a1508 100%);">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
+                  <path d="M5 17h14M7 11l2-4h6l2 4M5 17a2 2 0 110-4h14a2 2 0 110 4M7 17a1 1 0 11-2 0 1 1 0 012 0zm12 0a1 1 0 11-2 0 1 1 0 012 0z"/>
+                </svg>
+              </div>
+              <h3>Pre-Owned Luxury</h3>
+              <p>Carefully inspected vehicles sourced from Japan and the UAE. Every car undergoes a 120-point check before delivery.</p>
+              <span class="auto-feature-tag">Toyota · Lexus · Mercedes · BMW</span>
+            </div>
+            <div class="auto-feature-card scroll-reveal">
+              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #0d1a14 100%);">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 2a15 15 0 014 20M12 2a15 15 0 00-4 20M2 12h20"/>
+                </svg>
+              </div>
+              <h3>Direct Import</h3>
+              <p>We handle import logistics, customs clearance, and delivery across Uganda. Order your dream car and we source it globally.</p>
+              <span class="auto-feature-tag">Japan · UAE · UK · South Africa</span>
+            </div>
+            <div class="auto-feature-card scroll-reveal">
+              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a0d0d 100%);">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
+                  <path d="M9 12l2 2 4-4m5 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+              </div>
+              <h3>Verified Quality</h3>
+              <p>Every vehicle comes with inspection records, service history, and transparent pricing. No hidden fees, no surprises.</p>
+              <span class="auto-feature-tag">Certified · Documented · Guaranteed</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rental panel -->
+        <div class="auto-panel" id="panel-rental">
+          <div class="auto-panel-grid">
+            <div class="auto-feature-card scroll-reveal">
+              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a150a 100%);">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
+                  <rect x="3" y="4" width="18" height="16" rx="2"/>
+                  <path d="M3 10h18M8 4v16"/>
+                </svg>
+              </div>
+              <h3>Executive Fleet</h3>
+              <p>Premium sedan and SUV rentals for business executives, diplomats, and VIP clients in Kampala and Entebbe.</p>
+              <span class="auto-feature-tag">Daily · Weekly · Monthly</span>
+            </div>
+            <div class="auto-feature-card scroll-reveal">
+              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #0d0d1a 100%);">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
+                  <path d="M12 2l2 7h7l-5.5 4 2 7L12 16l-5.5 4 2-7L3 9h7z"/>
+                </svg>
+              </div>
+              <h3>Event & Wedding Cars</h3>
+              <p>Make your special day unforgettable with our luxury wedding fleet. Decorated to your specification with professional chauffeurs.</p>
+              <span class="auto-feature-tag">Range Rover · Prado · V8 Landcruiser</span>
+            </div>
+            <div class="auto-feature-card scroll-reveal">
+              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #141a0d 100%);">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
+                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
+                </svg>
+              </div>
+              <h3>Chauffeur Service</h3>
+              <p>Professional drivers available for airport transfers, city tours, and corporate transport across Uganda.</p>
+              <span class="auto-feature-tag">24/7 · Professional · Reliable</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Modifications panel -->
+        <div class="auto-panel" id="panel-mods">
+          <div class="auto-panel-grid">
+            <div class="auto-feature-card scroll-reveal">
+              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a0a14 100%);">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
+                  <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+                </svg>
+              </div>
+              <h3>Performance Upgrades</h3>
+              <p>ECU tuning, exhaust systems, suspension upgrades, and turbo installations for drivers who demand more from their machines.</p>
+              <span class="auto-feature-tag">Turbo · ECU · Exhaust · Suspension</span>
+            </div>
+            <div class="auto-feature-card scroll-reveal">
+              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a1410 100%);">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
+                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                </svg>
+              </div>
+              <h3>Body Kits & Wraps</h3>
+              <p>Custom body kits, vinyl wraps, paint protection film, and ceramic coating to make your car uniquely yours.</p>
+              <span class="auto-feature-tag">Wrap · PPF · Ceramic · Body Kit</span>
+            </div>
+            <div class="auto-feature-card scroll-reveal">
+              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #10141a 100%);">
+                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
+                  <rect x="2" y="3" width="20" height="14" rx="2"/>
+                  <path d="M8 21h8M12 17v4"/>
+                </svg>
+              </div>
+              <h3>Interior & Audio</h3>
+              <p>Custom leather upholstery, premium sound system installation, ambient lighting, and complete interior refresh packages.</p>
+              <span class="auto-feature-tag">Leather · Sound · Lighting · Dashboard</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-line"></div>
+  </section>
+
+  <!-- ============================================
+       SECTION 5 — ABOUT / FOUNDER
+       ============================================ -->
+  <section class="section section-about" id="about">
+    <div class="container">
+      <span class="section-label scroll-reveal">// THE FOUNDER</span>
+      <h2 class="section-headline scroll-reveal">
+        <span>Sserunjogi</span>
+        <span class="gold">Rashid</span>
+      </h2>
+      <div class="gold-divider-sm scroll-reveal"></div>
+
+      <div class="about-grid">
+        <div class="about-portrait scroll-reveal">
+          <div class="portrait-frame">
+            <!-- Elegant SVG placeholder for founder portrait -->
+            <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg">
+              <rect width="300" height="380" fill="#111" rx="8"/>
+              <circle cx="150" cy="140" r="60" fill="none" stroke="#C6993F" stroke-width="0.8" opacity="0.4"/>
+              <circle cx="150" cy="120" r="35" fill="none" stroke="#C6993F" stroke-width="0.5" opacity="0.3"/>
+              <path d="M100 220 Q150 180 200 220 Q200 280 150 300 Q100 280 100 220Z" fill="none" stroke="#C6993F" stroke-width="0.5" opacity="0.3"/>
+              <text x="150" y="350" text-anchor="middle" font-family="'DM Mono', monospace" font-size="10" fill="#C6993F" opacity="0.5">SSERUNJOGI RASHID</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="about-text scroll-reveal">
+          <p class="about-lead">
+            Sserunjogi Rashid founded Rashid Investments Ltd with a singular vision: 
+            to build a diversified portfolio that creates real value across multiple 
+            sectors of Uganda's growing economy.
+          </p>
+          <p>
+            Starting in forex trading, Rashid developed the discipline and analytical mindset 
+            that now drives every business decision. His approach to investing is patient, 
+            precise, and always long-term — whether analyzing a currency pair, evaluating 
+            a land plot, or sourcing a premium vehicle.
+          </p>
+          <p>
+            Based in Kampala, Rashid operates at the intersection of finance, real estate, 
+            and automotive services — serving a growing network of clients who trust his 
+            expertise and commitment to delivering value.
+          </p>
+
+          <div class="about-values">
+            <div class="value-item">
+              <span class="value-icon">◇</span>
+              <div>
+                <strong>Discipline</strong>
+                <span>Every trade, every deal, every decision is measured and intentional.</span>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">◇</span>
+              <div>
+                <strong>Transparency</strong>
+                <span>No hidden fees. No vague promises. Clients see exactly what they invest in.</span>
+              </div>
+            </div>
+            <div class="value-item">
+              <span class="value-icon">◇</span>
+              <div>
+                <strong>Long-term Value</strong>
+                <span>We don't chase trends. We build positions that appreciate over time.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECTION 6 — CONTACT
+       ============================================ -->
+  <section class="section section-contact" id="contact">
+    <div class="section-line"></div>
+    <div class="container">
+      <span class="section-label scroll-reveal">// GET IN TOUCH</span>
+      <h2 class="section-headline scroll-reveal">
+        <span>Let's Build</span>
+        <span class="gold">Together.</span>
+      </h2>
+      <div class="gold-divider-sm scroll-reveal"></div>
+
+      <div class="contact-grid">
+        <div class="contact-info scroll-reveal">
+          <p class="contact-intro">
+            Whether you're interested in learning forex, acquiring property, or sourcing 
+            a vehicle — the conversation starts here.
+          </p>
+
+          <div class="contact-details">
+            <div class="contact-item">
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1.5">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <path d="M22 6l-10 7L2 6"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:sserunjogirashiddonz@gmail.com">sserunjogirashiddonz@gmail.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1.5">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Location</strong>
+                <span>Kampala, Uganda</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <span class="contact-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="#128C7E" stroke="none">
+                  <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                </svg>
+              </span>
+              <div>
+                <strong>WhatsApp</strong>
+                <a href="#" id="contactWhatsapp">Chat with Rashid</a>
+              </div>
+            </div>
+          </div>
+
+          <a href="#" class="btn btn-whatsapp btn-whatsapp--lg" id="contactWhatsappBtn" target="_blank" rel="noopener">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Open WhatsApp Chat
+          </a>
+        </div>
+
+        <!-- Contact form -->
+        <form class="contact-form scroll-reveal" id="contactForm">
+          <div class="form-group">
+            <label for="formName">Full Name</label>
+            <input type="text" id="formName" name="name" placeholder="Your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="formEmail">Email Address</label>
+            <input type="email" id="formEmail" name="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="formInterest">Area of Interest</label>
+            <select id="formInterest" name="interest" required>
+              <option value="" disabled selected>Select a vertical</option>
+              <option value="Trading">Forex Trading & Mentorship</option>
+              <option value="Real Estate">Real Estate</option>
+              <option value="Automotive">Automotive</option>
+              <option value="General">General Inquiry</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="formMessage">Message</label>
+            <textarea id="formMessage" name="message" rows="4" placeholder="Tell us what you're looking for..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-submit">Send Message →</button>
+          <p class="form-note">Your message will be sent directly to Rashid's inbox.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="section-line"></div>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <!-- Same SVG logo from nav -->
+          <svg class="logo-svg" viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="30" cy="24" r="20" fill="none" stroke="#C6993F" stroke-width="0.8"/>
+            <text x="20" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">R</text>
+            <text x="32" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">I</text>
+          </svg>
+          <div class="logo-text">
+            <span class="logo-name">RASHID INVESTMENTS</span>
+            <span class="logo-location">KAMPALA · UGANDA</span>
+          </div>
+        </div>
+
+        <div class="footer-nav">
+          <a href="#trading">Trading</a>
+          <a href="#realestate">Real Estate</a>
+          <a href="#automotive">Automotive</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-legal">
+          <p>© 2026 Rashid Investments Ltd. All rights reserved.</p>
+          <p class="footer-disclaimer">Investment involves risk. Past performance does not guarantee future results.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+  <!-- TradingView widget script loaded by app.js -->
+</body>
+</html>
