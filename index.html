@@ -3,13 +3,13 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Rashid Investments Ltd — Forex Trading, Real Estate & Automotive | Kampala, Uganda</title>
-  <meta name="description" content="Rashid Investments Ltd is a Ugandan multi-sector portfolio company specializing in forex trading & mentorship, premium real estate, and exclusive automotive services. Founded by Sserunjogi Rashid in Kampala." />
-  <meta name="keywords" content="Rashid Investments, Forex Trading Uganda, Real Estate Kampala, Car Sales Uganda, Investment Portfolio" />
-  <meta property="og:title" content="Rashid Investments Ltd — Multi-Sector Portfolio, Kampala" />
+  <title>Rashid Donz Enterprises — Forex Trading, Real Estate & Automotive | Kampala, Uganda</title>
+  <meta name="description" content="Rashid Donz Enterprises is a Ugandan multi-sector portfolio company specializing in forex trading & mentorship, premium real estate, and exclusive automotive services. Founded by Sserunjogi Rashid in Kampala." />
+  <meta name="keywords" content="Rashid Donz Enterprises, Forex Trading Uganda, Real Estate Kampala, Car Sales Uganda, Investment Portfolio" />
+  <meta property="og:title" content="Rashid Donz Enterprises — Multi-Sector Portfolio, Kampala" />
   <meta property="og:description" content="Forex trading, premium real estate, and exclusive automotive services. Uganda's trusted multi-sector portfolio." />
   <meta property="og:type" content="website" />
-
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
   <!-- Google Fonts: Cormorant (display), DM Sans (body), DM Mono (labels) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,17 +25,17 @@
   <nav class="nav" id="nav">
     <div class="nav-inner">
       <!-- Logo — SVG inline monogram -->
-      <a href="#hero" class="nav-logo" aria-label="Rashid Investments Home">
+      <a href="#hero" class="nav-logo" aria-label="Rashid Donz Enterprises Home">
         <svg class="logo-svg" viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
-          <!-- Thin circle containing the RI monogram -->
+          <!-- Thin circle containing the RD monogram -->
           <circle cx="30" cy="24" r="20" fill="none" stroke="#C6993F" stroke-width="0.8"/>
           <!-- R letter — tall, elegant strokes -->
           <text x="20" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">R</text>
-          <!-- I letter — paired with R -->
-          <text x="32" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">I</text>
+          <!-- D letter — paired with R -->
+          <text x="32" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">D</text>
         </svg>
         <div class="logo-text">
-          <span class="logo-name">RASHID INVESTMENTS</span>
+          <span class="logo-name">RASHID DONZ</span>
           <span class="logo-location">KAMPALA · UGANDA</span>
         </div>
       </a>
@@ -104,7 +104,7 @@
         Forex trading. Premium real estate. 
         Exclusive automotive services. 
         All representing the standard of 
-        Rashid Investments Ltd — Uganda's 
+        Rashid Donz Enterprises — Uganda's 
         trusted multi-sector portfolio.
       </p>
 
@@ -162,7 +162,7 @@
         <!-- RIGHT — Trading info & services -->
         <div class="trading-info scroll-reveal">
           <p class="trading-intro">
-            Rashid Investments delivers precision forex trading and structured mentorship programs. 
+            Rashid Donz Enterprises delivers precision forex trading and structured mentorship programs. 
             We trade major pairs, gold (XAUUSD), and emerging market currencies — combining 
             technical discipline with fundamental analysis shaped by years of market exposure.
           </p>
@@ -231,125 +231,78 @@
         From Kampala suburbs to emerging satellite towns — we identify value before the market catches up.
       </p>
 
-      <!-- Property filter tabs -->
-      <div class="property-filters scroll-reveal">
-        <button class="filter-btn active" data-filter="all">All Properties</button>
-        <button class="filter-btn" data-filter="land">Land</button>
-        <button class="filter-btn" data-filter="residential">Residential</button>
-        <button class="filter-btn" data-filter="commercial">Commercial</button>
-      </div>
-
-      <!-- Property cards grid -->
+      <!--
+        REAL ESTATE PHOTOS:
+        Place photos in these folders next to index.html:
+        photos/land/land-1.jpg  land-2.jpg  land-3.jpg
+        photos/houses/house-1.jpg  house-2.jpg
+        photos/commercial/commercial-1.jpg
+        Photos load automatically. No other changes needed.
+      -->
       <div class="property-grid" id="propertyGrid">
         <!-- Card 1 -->
-        <div class="property-card scroll-reveal" data-type="land">
-          <div class="property-img" style="background: linear-gradient(135deg, #1a1a0a 0%, #2d2810 100%);">
-            <span class="property-badge">Available</span>
-            <div class="property-img-placeholder">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1">
-                <path d="M3 21L12 3l9 18H3z"/>
-                <path d="M7 21l3-6 4 3 4-8"/>
-              </svg>
-            </div>
+        <div class="property-card scroll-reveal">
+          <div class="property-img" style="height: 220px;">
+            <span class="property-badge">LAND</span>
+            <img src="photos/land/land-1.jpg" alt="Land" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80'">
           </div>
           <div class="property-body">
-            <span class="property-type">LAND</span>
-            <h3 class="property-title">50x100ft Plot — Mukono</h3>
-            <p class="property-location">📍 Mukono, Central Uganda</p>
-            <div class="property-specs">
-              <span>50 × 100 ft</span>
-              <span>Titled</span>
-              <span>Ready to build</span>
-            </div>
-            <div class="property-footer">
-              <span class="property-price">UGX 35M</span>
-              <a href="#contact" class="property-cta">Inquire →</a>
-            </div>
+            <a href="#contact" class="btn btn-whatsapp" id="contactWhatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
           </div>
         </div>
 
         <!-- Card 2 -->
-        <div class="property-card scroll-reveal" data-type="land">
-          <div class="property-img" style="background: linear-gradient(135deg, #0a1a0d 0%, #102815 100%);">
-            <span class="property-badge">Hot Deal</span>
-            <div class="property-img-placeholder">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1">
-                <path d="M3 21L12 3l9 18H3z"/>
-                <path d="M7 21l3-6 4 3 4-8"/>
-              </svg>
-            </div>
+        <div class="property-card scroll-reveal">
+          <div class="property-img" style="height: 220px;">
+            <span class="property-badge">LAND</span>
+            <img src="photos/land/land-2.jpg" alt="Land" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1524813686514-a57563d77965?w=800&q=80'">
           </div>
           <div class="property-body">
-            <span class="property-type">LAND</span>
-            <h3 class="property-title">1 Acre — Entebbe Road</h3>
-            <p class="property-location">📍 Entebbe Road Corridor</p>
-            <div class="property-specs">
-              <span>1 Acre</span>
-              <span>Titled</span>
-              <span>Commercial zone</span>
-            </div>
-            <div class="property-footer">
-              <span class="property-price">UGX 180M</span>
-              <a href="#contact" class="property-cta">Inquire →</a>
-            </div>
+            <a href="#contact" class="btn btn-whatsapp" id="contactWhatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
           </div>
         </div>
 
         <!-- Card 3 -->
-        <div class="property-card scroll-reveal" data-type="residential">
-          <div class="property-img" style="background: linear-gradient(135deg, #1a140a 0%, #28200e 100%);">
-            <span class="property-badge">New Listing</span>
-            <div class="property-img-placeholder">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1">
-                <rect x="3" y="10" width="18" height="11" rx="1"/>
-                <path d="M12 3l9 7H3l9-7z"/>
-                <rect x="9" y="15" width="6" height="6"/>
-              </svg>
-            </div>
+        <div class="property-card scroll-reveal">
+          <div class="property-img" style="height: 220px;">
+            <span class="property-badge">HOUSE</span>
+            <img src="photos/houses/house-1.jpg" alt="House" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80'">
           </div>
           <div class="property-body">
-            <span class="property-type">RESIDENTIAL</span>
-            <h3 class="property-title">3-Bed Bungalow — Kira</h3>
-            <p class="property-location">📍 Kira, Wakiso District</p>
-            <div class="property-specs">
-              <span>3 Bedrooms</span>
-              <span>2 Baths</span>
-              <span>Boys quarter</span>
-            </div>
-            <div class="property-footer">
-              <span class="property-price">UGX 250M</span>
-              <a href="#contact" class="property-cta">Inquire →</a>
-            </div>
+            <a href="#contact" class="btn btn-whatsapp" id="contactWhatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
           </div>
         </div>
 
         <!-- Card 4 -->
-        <div class="property-card scroll-reveal" data-type="commercial">
-          <div class="property-img" style="background: linear-gradient(135deg, #0d0d1a 0%, #151528 100%);">
-            <span class="property-badge">Prime</span>
-            <div class="property-img-placeholder">
-              <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="1">
-                <rect x="4" y="6" width="16" height="15" rx="1"/>
-                <line x1="4" y1="10" x2="20" y2="10"/>
-                <line x1="9" y1="6" x2="9" y2="21"/>
-                <line x1="15" y1="6" x2="15" y2="21"/>
-                <line x1="4" y1="15" x2="20" y2="15"/>
-              </svg>
-            </div>
+        <div class="property-card scroll-reveal">
+          <div class="property-img" style="height: 220px;">
+            <span class="property-badge">HOUSE</span>
+            <img src="photos/houses/house-2.jpg" alt="House" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80'">
           </div>
           <div class="property-body">
-            <span class="property-type">COMMERCIAL</span>
-            <h3 class="property-title">Retail Space — Naalya</h3>
-            <p class="property-location">📍 Naalya, Kampala</p>
-            <div class="property-specs">
-              <span>1,200 sqft</span>
-              <span>Ground floor</span>
-              <span>High traffic</span>
-            </div>
-            <div class="property-footer">
-              <span class="property-price">UGX 8M/yr</span>
-              <a href="#contact" class="property-cta">Inquire →</a>
-            </div>
+            <a href="#contact" class="btn btn-whatsapp" id="contactWhatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="property-card scroll-reveal">
+          <div class="property-img" style="height: 220px;">
+            <span class="property-badge">COMMERCIAL</span>
+            <img src="photos/commercial/commercial-1.jpg" alt="Commercial" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80'">
+          </div>
+          <div class="property-body">
+            <a href="#contact" class="btn btn-whatsapp" id="contactWhatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
+          </div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="property-card scroll-reveal">
+          <div class="property-img" style="height: 220px;">
+            <span class="property-badge">LAND</span>
+            <img src="photos/land/land-3.jpg" alt="Land" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=800&q=80'">
+          </div>
+          <div class="property-body">
+            <a href="#contact" class="btn btn-whatsapp" id="contactWhatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
           </div>
         </div>
       </div>
@@ -371,7 +324,7 @@
 
       <p class="section-intro scroll-reveal">
         From sourcing exclusive vehicles to premium rentals and performance modifications — 
-        Rashid Investments delivers the automotive experience that matches your standards.
+        Rashid Donz Enterprises delivers the automotive experience that matches your standards.
       </p>
 
       <!-- Automotive service tabs -->
@@ -381,41 +334,78 @@
         <button class="auto-tab" data-auto="mods">Modifications</button>
       </div>
 
-      <!-- Tab panels -->
+      <!--
+        AUTOMOTIVE PHOTOS:
+        photos/cars/sale/car-1.jpg through car-6.jpg
+        photos/cars/rental/rental-1.jpg through rental-3.jpg
+        photos/cars/mods/mod-1-before.jpg + mod-1-after.jpg
+                         mod-2-before.jpg + mod-2-after.jpg
+                         mod-3-before.jpg + mod-3-after.jpg
+        Update car name text in each card to match 
+        the actual vehicle shown in the photo.
+      -->
       <div class="auto-panels">
         <!-- Sales panel -->
         <div class="auto-panel active" id="panel-sales">
           <div class="auto-panel-grid">
-            <div class="auto-feature-card scroll-reveal">
-              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a1508 100%);">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
-                  <path d="M5 17h14M7 11l2-4h6l2 4M5 17a2 2 0 110-4h14a2 2 0 110 4M7 17a1 1 0 11-2 0 1 1 0 012 0zm12 0a1 1 0 11-2 0 1 1 0 012 0z"/>
-                </svg>
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0;">
+                <img src="photos/cars/sale/car-1.jpg" alt="Car" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1503376712394-6b3d1b4021bb?w=800&q=80'">
               </div>
-              <h3>Pre-Owned Luxury</h3>
-              <p>Carefully inspected vehicles sourced from Japan and the UAE. Every car undergoes a 120-point check before delivery.</p>
-              <span class="auto-feature-tag">Toyota · Lexus · Mercedes · BMW</span>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Mercedes-Benz CLS 53 AMG</h3>
+                <a href="#" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
+              </div>
             </div>
-            <div class="auto-feature-card scroll-reveal">
-              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #0d1a14 100%);">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
-                  <circle cx="12" cy="12" r="10"/>
-                  <path d="M12 2a15 15 0 014 20M12 2a15 15 0 00-4 20M2 12h20"/>
-                </svg>
+
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0;">
+                <img src="photos/cars/sale/car-2.jpg" alt="Car" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=800&q=80'">
               </div>
-              <h3>Direct Import</h3>
-              <p>We handle import logistics, customs clearance, and delivery across Uganda. Order your dream car and we source it globally.</p>
-              <span class="auto-feature-tag">Japan · UAE · UK · South Africa</span>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Mercedes-Benz G63</h3>
+                <a href="#" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
+              </div>
             </div>
-            <div class="auto-feature-card scroll-reveal">
-              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a0d0d 100%);">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
-                  <path d="M9 12l2 2 4-4m5 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                </svg>
+
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0;">
+                <img src="photos/cars/sale/car-3.jpg" alt="Car" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542282088-fe8426682b8f?w=800&q=80'">
               </div>
-              <h3>Verified Quality</h3>
-              <p>Every vehicle comes with inspection records, service history, and transparent pricing. No hidden fees, no surprises.</p>
-              <span class="auto-feature-tag">Certified · Documented · Guaranteed</span>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Mercedes-Benz CLS 53 AMG</h3>
+                <a href="#" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
+              </div>
+            </div>
+
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0;">
+                <img src="photos/cars/sale/car-4.jpg" alt="Car" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80'">
+              </div>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Porsche 911 Turbo S</h3>
+                <a href="#" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
+              </div>
+            </div>
+
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0;">
+                <img src="photos/cars/sale/car-5.jpg" alt="Car" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1580273916550-e323be2ae537?w=800&q=80'">
+              </div>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Mercedes-Benz GLE 53 AMG</h3>
+                <a href="#" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
+              </div>
+            </div>
+
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0;">
+                <img src="photos/cars/sale/car-6.jpg" alt="Car" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1549399542-7e3f8511588f?w=800&q=80'">
+              </div>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Lexus LX 570</h3>
+                <a href="#" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">Inquire via WhatsApp →</a>
+              </div>
             </div>
           </div>
         </div>
@@ -423,36 +413,37 @@
         <!-- Rental panel -->
         <div class="auto-panel" id="panel-rental">
           <div class="auto-panel-grid">
-            <div class="auto-feature-card scroll-reveal">
-              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a150a 100%);">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
-                  <rect x="3" y="4" width="18" height="16" rx="2"/>
-                  <path d="M3 10h18M8 4v16"/>
-                </svg>
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0;">
+                <img src="photos/cars/rental/rental-1.jpg" alt="Car" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1549314421-2bb411cf2432?w=800&q=80'">
               </div>
-              <h3>Executive Fleet</h3>
-              <p>Premium sedan and SUV rentals for business executives, diplomats, and VIP clients in Kampala and Entebbe.</p>
-              <span class="auto-feature-tag">Daily · Weekly · Monthly</span>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--gold); margin-bottom: 0.5rem; text-transform: uppercase;">Available for Hire</div>
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Executive Prado TXL</h3>
+                <a href="#" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">Book via WhatsApp →</a>
+              </div>
             </div>
-            <div class="auto-feature-card scroll-reveal">
-              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #0d0d1a 100%);">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
-                  <path d="M12 2l2 7h7l-5.5 4 2 7L12 16l-5.5 4 2-7L3 9h7z"/>
-                </svg>
+
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0;">
+                <img src="photos/cars/rental/rental-2.jpg" alt="Car" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1549399542-7e3f8511588f?w=800&q=80'">
               </div>
-              <h3>Event & Wedding Cars</h3>
-              <p>Make your special day unforgettable with our luxury wedding fleet. Decorated to your specification with professional chauffeurs.</p>
-              <span class="auto-feature-tag">Range Rover · Prado · V8 Landcruiser</span>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--gold); margin-bottom: 0.5rem; text-transform: uppercase;">Available for Hire</div>
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Event Cruiser Fleet</h3>
+                <a href="#" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">Book via WhatsApp →</a>
+              </div>
             </div>
-            <div class="auto-feature-card scroll-reveal">
-              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #141a0d 100%);">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
-                  <path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/>
-                </svg>
+
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0;">
+                <img src="photos/cars/rental/rental-3.jpg" alt="Car" style="height: 100%; width: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1542282088-fe8426682b8f?w=800&q=80'">
               </div>
-              <h3>Chauffeur Service</h3>
-              <p>Professional drivers available for airport transfers, city tours, and corporate transport across Uganda.</p>
-              <span class="auto-feature-tag">24/7 · Professional · Reliable</span>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--gold); margin-bottom: 0.5rem; text-transform: uppercase;">Available for Hire</div>
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">VIP G-Class</h3>
+                <a href="#" class="btn btn-whatsapp" style="width: 100%; justify-content: center;">Book via WhatsApp →</a>
+              </div>
             </div>
           </div>
         </div>
@@ -460,36 +451,37 @@
         <!-- Modifications panel -->
         <div class="auto-panel" id="panel-mods">
           <div class="auto-panel-grid">
-            <div class="auto-feature-card scroll-reveal">
-              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a0a14 100%);">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
-                  <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
-                </svg>
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0; display: flex;">
+                <img src="photos/cars/mods/mod-1-before.jpg" alt="Before" style="width: 50%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=400&q=80'">
+                <img src="photos/cars/mods/mod-1-after.jpg" alt="After" style="width: 50%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1549399542-7e3f8511588f?w=400&q=80'">
               </div>
-              <h3>Performance Upgrades</h3>
-              <p>ECU tuning, exhaust systems, suspension upgrades, and turbo installations for drivers who demand more from their machines.</p>
-              <span class="auto-feature-tag">Turbo · ECU · Exhaust · Suspension</span>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Performance Upgrades</h3>
+                <p style="margin: 0; padding: 0; font-size: 0.85rem; color: var(--muted); line-height: 1.6;">ECU tuning, exhaust systems, suspension upgrades.</p>
+              </div>
             </div>
-            <div class="auto-feature-card scroll-reveal">
-              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #1a1410 100%);">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
-                  <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
-                </svg>
+
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0; display: flex;">
+                <img src="photos/cars/mods/mod-2-before.jpg" alt="Before" style="width: 50%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=400&q=80'">
+                <img src="photos/cars/mods/mod-2-after.jpg" alt="After" style="width: 50%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1549399542-7e3f8511588f?w=400&q=80'">
               </div>
-              <h3>Body Kits & Wraps</h3>
-              <p>Custom body kits, vinyl wraps, paint protection film, and ceramic coating to make your car uniquely yours.</p>
-              <span class="auto-feature-tag">Wrap · PPF · Ceramic · Body Kit</span>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Body Kits & Wraps</h3>
+                <p style="margin: 0; padding: 0; font-size: 0.85rem; color: var(--muted); line-height: 1.6;">Custom body kits, vinyl wraps, PPF, and ceramic coating.</p>
+              </div>
             </div>
-            <div class="auto-feature-card scroll-reveal">
-              <div class="auto-feature-visual" style="background: linear-gradient(135deg, #111 0%, #10141a 100%);">
-                <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#C6993F" stroke-width="0.8">
-                  <rect x="2" y="3" width="20" height="14" rx="2"/>
-                  <path d="M8 21h8M12 17v4"/>
-                </svg>
+
+            <div class="auto-feature-card scroll-reveal" style="padding: 0; overflow: hidden;">
+              <div class="auto-feature-visual" style="height: 210px; padding: 0; display: flex;">
+                <img src="photos/cars/mods/mod-3-before.jpg" alt="Before" style="width: 50%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?w=400&q=80'">
+                <img src="photos/cars/mods/mod-3-after.jpg" alt="After" style="width: 50%; height: 100%; object-fit: cover;" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1549399542-7e3f8511588f?w=400&q=80'">
               </div>
-              <h3>Interior & Audio</h3>
-              <p>Custom leather upholstery, premium sound system installation, ambient lighting, and complete interior refresh packages.</p>
-              <span class="auto-feature-tag">Leather · Sound · Lighting · Dashboard</span>
+              <div class="auto-body" style="padding: 1.25rem 1.5rem;">
+                <h3 style="font-family: var(--font-display); font-size: 1.1rem; color: var(--white); margin: 0 0 1rem 0; padding: 0;">Interior & Audio</h3>
+                <p style="margin: 0; padding: 0; font-size: 0.85rem; color: var(--muted); line-height: 1.6;">Custom leather upholstery and premium sound system.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -513,20 +505,14 @@
       <div class="about-grid">
         <div class="about-portrait scroll-reveal">
           <div class="portrait-frame">
-            <!-- Elegant SVG placeholder for founder portrait -->
-            <svg viewBox="0 0 300 380" xmlns="http://www.w3.org/2000/svg">
-              <rect width="300" height="380" fill="#111" rx="8"/>
-              <circle cx="150" cy="140" r="60" fill="none" stroke="#C6993F" stroke-width="0.8" opacity="0.4"/>
-              <circle cx="150" cy="120" r="35" fill="none" stroke="#C6993F" stroke-width="0.5" opacity="0.3"/>
-              <path d="M100 220 Q150 180 200 220 Q200 280 150 300 Q100 280 100 220Z" fill="none" stroke="#C6993F" stroke-width="0.5" opacity="0.3"/>
-              <text x="150" y="350" text-anchor="middle" font-family="'DM Mono', monospace" font-size="10" fill="#C6993F" opacity="0.5">SSERUNJOGI RASHID</text>
-            </svg>
+            <!-- Founder Portrait -->
+            <img src="photos/founder.jpg" alt="Sserunjogi Rashid" style="width: 100%; max-width: 300px; height: 380px; object-fit: cover; border-radius: 8px;">
           </div>
         </div>
 
         <div class="about-text scroll-reveal">
           <p class="about-lead">
-            Sserunjogi Rashid founded Rashid Investments Ltd with a singular vision: 
+            Sserunjogi Rashid founded Rashid Donz Enterprises with a singular vision: 
             to build a diversified portfolio that creates real value across multiple 
             sectors of Uganda's growing economy.
           </p>
@@ -679,10 +665,10 @@
           <svg class="logo-svg" viewBox="0 0 120 60" xmlns="http://www.w3.org/2000/svg">
             <circle cx="30" cy="24" r="20" fill="none" stroke="#C6993F" stroke-width="0.8"/>
             <text x="20" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">R</text>
-            <text x="32" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">I</text>
+            <text x="32" y="31" font-family="'Cormorant', serif" font-weight="300" font-size="22" fill="#C6993F">D</text>
           </svg>
           <div class="logo-text">
-            <span class="logo-name">RASHID INVESTMENTS</span>
+            <span class="logo-name">RASHID DONZ</span>
             <span class="logo-location">KAMPALA · UGANDA</span>
           </div>
         </div>
@@ -695,7 +681,7 @@
         </div>
 
         <div class="footer-legal">
-          <p>© 2026 Rashid Investments Ltd. All rights reserved.</p>
+          <p>© 2025 Rashid Donz Enterprises</p>
           <p class="footer-disclaimer">Investment involves risk. Past performance does not guarantee future results.</p>
         </div>
       </div>

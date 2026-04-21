@@ -1,5 +1,5 @@
 /* ============================================
-   RASHID INVESTMENTS — app.js
+   RASHID DONZ ENTERPRISES — app.js
    All interactivity: canvas particles, scroll 
    reveal, nav tracking, property filters, 
    auto tabs, TradingView, WhatsApp links, 
@@ -17,7 +17,7 @@ const WHATSAPP_NUMBER = (typeof CONFIG !== 'undefined' && CONFIG.WHATSAPP_NUMBER
   : '256700000000';
 
 /* Build WhatsApp URL with pre-filled message */
-const WHATSAPP_URL = `https://wa.me/${+256757156267}?text=${encodeURIComponent('Hello Rashid, I visited your website and I\'m interested in learning more about Rashid Investments.')}`;
+const WHATSAPP_URL = `https://wa.me/${+256757156267}?text=${encodeURIComponent('Hello Rashid, I visited your website and I\'m interested in learning more about Rashid Donz Enterprises.')}`;
 
 /* ============================================
    1. WHATSAPP LINK SETUP
@@ -143,7 +143,7 @@ function initHeroCanvas() {
   let width, height;
   let mouseX = -9999;
   let mouseY = -9999;
-  const PARTICLE_COUNT = 80;
+  const PARTICLE_COUNT = 30;
   const CONNECTION_DISTANCE = 150;
   const MOUSE_REPEL_DISTANCE = 200;
   const particles = [];
@@ -261,47 +261,7 @@ function initHeroCanvas() {
   console.log('[RI] Hero canvas initialized with', PARTICLE_COUNT, 'particles');
 }
 
-/* ============================================
-   6. PROPERTY FILTER SYSTEM
-   Filter buttons show/hide property cards
-   based on data-type attribute. Uses CSS
-   class toggle rather than DOM manipulation
-   for better performance.
-   ============================================ */
-function initPropertyFilters() {
-  const buttons = document.querySelectorAll('.filter-btn');
-  const cards = document.querySelectorAll('.property-card');
 
-  buttons.forEach(btn => {
-    btn.addEventListener('click', () => {
-      /* Update active button state */
-      buttons.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
-
-      const filter = btn.dataset.filter;
-      console.log('[RI] Property filter:', filter);
-
-      /* Show/hide cards with a brief animation */
-      cards.forEach(card => {
-        if (filter === 'all' || card.dataset.type === filter) {
-          card.classList.remove('hidden');
-          /* Re-trigger reveal animation for freshly shown cards */
-          card.style.opacity = '0';
-          card.style.transform = 'translateY(16px)';
-          requestAnimationFrame(() => {
-            card.style.transition = 'opacity 0.4s ease, transform 0.4s ease';
-            card.style.opacity = '1';
-            card.style.transform = 'translateY(0)';
-          });
-        } else {
-          card.classList.add('hidden');
-        }
-      });
-    });
-  });
-
-  console.log('[RI] Property filters initialized');
-}
 
 /* ============================================
    7. AUTOMOTIVE TABS
@@ -361,7 +321,8 @@ function initTradingView() {
       /* Initialize the widget with dark theme settings
          matching our design system */
       new TradingView.widget({
-        autosize: true,
+        width: "100%",
+        height: 420,
         symbol: 'OANDA:XAUUSD',
         interval: '60',
         timezone: 'Africa/Nairobi',
@@ -439,7 +400,7 @@ function initContactForm() {
     console.log('[RI] Form submitted:', { name, email, interest, message });
 
     /* Build mailto URL with structured body */
-    const subject = encodeURIComponent(`[Rashid Investments] ${interest} Inquiry from ${name}`);
+    const subject = encodeURIComponent(`[Rashid Donz Enterprises] ${interest} Inquiry from ${name}`);
     const body = encodeURIComponent(
       `Name: ${name}\n` +
       `Email: ${email}\n` +
@@ -529,14 +490,13 @@ function initNavScroll() {
    crash the others.
    ============================================ */
 document.addEventListener('DOMContentLoaded', () => {
-  console.log('[RI] Rashid Investments — Initializing...');
+  console.log('[RI] Rashid Donz Enterprises — Initializing...');
 
   try { initWhatsAppLinks(); } catch (e) { console.error('[RI] WhatsApp init error:', e); }
   try { initMobileNav(); } catch (e) { console.error('[RI] Mobile nav error:', e); }
   try { initScrollTracking(); } catch (e) { console.error('[RI] Scroll tracking error:', e); }
   try { initScrollReveal(); } catch (e) { console.error('[RI] Scroll reveal error:', e); }
   try { initHeroCanvas(); } catch (e) { console.error('[RI] Canvas error:', e); }
-  try { initPropertyFilters(); } catch (e) { console.error('[RI] Property filters error:', e); }
   try { initAutoTabs(); } catch (e) { console.error('[RI] Auto tabs error:', e); }
   try { initTradingView(); } catch (e) { console.error('[RI] TradingView error:', e); }
   try { initContactForm(); } catch (e) { console.error('[RI] Contact form error:', e); }
