@@ -399,23 +399,22 @@ function initContactForm() {
 
     console.log('[RI] Form submitted:', { name, email, interest, message });
 
-    /* Build mailto URL with structured body */
-    const subject = encodeURIComponent(`[Rashid Donz Enterprises] ${interest} Inquiry from ${name}`);
-    const body = encodeURIComponent(
-      `Name: ${name}\n` +
-      `Email: ${email}\n` +
-      `Interest: ${interest}\n\n` +
-      `Message:\n${message}\n\n` +
-      `---\nSent from rashidinvestments.com`
+    /* Build WhatsApp URL with structured message */
+    const text = encodeURIComponent(
+      `*New Website Inquiry*\n\n` +
+      `*Name:* ${name}\n` +
+      `*Email:* ${email}\n` +
+      `*Interest:* ${interest}\n\n` +
+      `*Message:*\n${message}`
     );
 
-    const mailtoURL = `mailto:sserunjogirashiddonz@gmail.com?subject=${subject}&body=${body}`;
-    window.location.href = mailtoURL;
+    const waURL = `https://wa.me/${WHATSAPP_NUMBER.replace(/\+/g, '')}?text=${text}`;
+    window.open(waURL, '_blank');
 
     /* Show confirmation to user */
     const submitBtn = form.querySelector('.btn-submit');
     const originalText = submitBtn.textContent;
-    submitBtn.textContent = '✓ Opening Email Client...';
+    submitBtn.textContent = '✓ Opening WhatsApp...';
     submitBtn.style.background = 'var(--gold)';
     submitBtn.style.color = '#080808';
     submitBtn.style.borderColor = 'var(--gold)';
